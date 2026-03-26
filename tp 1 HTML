@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>emploi du tepms </title>
+</head>
+<body>
+
+<h2>   emploi du temps </h2>
+<table border="1">
+<tr>
+  <th>Heure</th>
+  <th>9:00 - 10:30</th>
+  <th>10:30 - 12:00</th>
+  <th>12:15 - 13:45</th>
+  <th>13:45 - 15:15</th>
+  <th>15:30 - 17:00</th>
+  <th>17:00 - 18:30</th>
+</tr>
+
+<tr>
+  <td>Lundi</td>
+  <td>programmation python 2 cours amphi A - prof M.laraqui</td>
+  <td>algorithme et programmation C2 cours-prof H.oudani amphi A </td>
+  <td></td>
+  <td>algorithme et programmation C2 <span style="color:red;">td/tp grp1-salle P2</span></td>
+  <td>programmation python 2  A.elouardi<span style="color:red;">td/tp grp2-salle P2</span></td>
+  <td>programmation python 2 A.elouardi <span style="color:red;">td/tp grp2-salle P2 prof A.elouardi</span></td>
+</tr>
+
+<tr>
+  <td>Mardi</td>
+  <td> programmation python 2 prof A.elouardi <span style="color:red;">td/tp grp1-salle P2 </span></td>
+  <td></td>
+  <td>digital skills & IA cours-amphi A prof A.elouardi</td>
+  <td>digital skills & AI-amphi A prof A.elouardi</td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr>
+  <td>mercredi</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>algorithme et programmation C2 prof H.oudani<span style="color:red;">td/tp grp2-salle P2</span></td>
+  <td>algebre2 td-amphi A prof I.Boutaayamo</td>
+  <td>analyse2 td-amphi A prof A.hadri</td>
+</tr>
+
+<tr>
+  <td>jeudi</td>
+  <td>traitement du signal cours-amphi A prof H.azzahhafi</td>
+  <td>traitement du signal td-amphi A prof H.azzahhafi</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr>
+  <td>vendredi</td>
+  <td>algebre 2 cours-amphi C prof I.boutaayamo</td>
+  <td>analyse 2 cours-amphi C prof A.hadri</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
+<tr>
+  <td>samedi</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>programmation web 1 prof A.hakem <span style="color:red;">td/tp grp2-salle P2 </span> </td>
+  <td>programmation web 1 cours-salle P1 prof K.omari</td>
+  <td>programmation web 1 prof K.omari<span style="color:red;">td/tp g1 salle P2 </span></td>
+</tr>
+
+</table>
+
+</body>
+</html>
+
+
+t
